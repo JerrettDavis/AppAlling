@@ -20,11 +20,11 @@
       },
       "TinyBDD.Xunit.v3": {
         "type": "Direct",
-        "requested": "[0.19.48, )",
-        "resolved": "0.19.48",
-        "contentHash": "/Rx0Y0CXY9owZxd5meQEQ4KJO4Y66oM5LXA9RCefNk3daUplCdkWa7bZ5a4sQGTMjMNkypHcOHvAEkVrCI8WoA==",
+        "requested": "[0.19.49, )",
+        "resolved": "0.19.49",
+        "contentHash": "0c2L3L5LAV3eJdcfyD9AbIJTM/peWdM0rpqRms89FvimkfV0B1eI+YHElYS6MRF2sFn1WQvYKHxx8OjpQVzL2A==",
         "dependencies": {
-          "TinyBDD": "0.19.48",
+          "TinyBDD": "0.19.49",
           "xunit.v3.extensibility.core": "3.2.2"
         }
       },
@@ -203,8 +203,8 @@
       },
       "TinyBDD": {
         "type": "Transitive",
-        "resolved": "0.19.48",
-        "contentHash": "Jt1szaprTcNSGpaM4UhQNwjYoFdaZH/apNGUrewyHlHwoHVDt9srwTIMEOC9a3mwJjnGWLEVmFKLEJMLrBHAVw==",
+        "resolved": "0.19.49",
+        "contentHash": "yYuUOWg+T8waRKQVmchaRWQI3DFAdMPEW+kWA1Kdx3LnUKmIUGT+L8TQB8c+pIKOC7VR36Xv1y3PUpqF1bLwnQ==",
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection": "10.0.8",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8"
